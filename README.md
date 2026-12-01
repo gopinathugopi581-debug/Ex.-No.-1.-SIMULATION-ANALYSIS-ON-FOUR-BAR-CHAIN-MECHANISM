@@ -31,14 +31,15 @@ Step 4: Set crank AB to rotate clockwise at 100 rpm. Confirm that link CD is fre
 Step 5: Run the simulation and observe the mechanism through a complete crank rotation. Record the displacement and velocity of the links at the required crank positions.
 
 Step 6: Save or capture the simulation results, then report the displacement and velocity analysis with the mechanism diagram.
-<img width="1216" height="785" alt="image" src="https://github.com/user-attachments/assets/24fddd5f-d913-4b8a-a6ee-dd7fcd8df25f" />
-<img width="1212" height="485" alt="image" src="https://github.com/user-attachments/assets/77299338-81cd-4282-8ffb-e219bb76634a" />
-<img width="1237" height="590" alt="image" src="https://github.com/user-attachments/assets/6a4fc053-feca-44fa-9ff5-c1bdc2f7604a" />
+
 
 
 ## Output:
 ### Name:Gopinath n
 ### Register Number:26007691 
+<img width="1216" height="785" alt="image" src="https://github.com/user-attachments/assets/24fddd5f-d913-4b8a-a6ee-dd7fcd8df25f" />
+<img width="1212" height="485" alt="image" src="https://github.com/user-attachments/assets/77299338-81cd-4282-8ffb-e219bb76634a" />
+<img width="1237" height="590" alt="image" src="https://github.com/user-attachments/assets/6a4fc053-feca-44fa-9ff5-c1bdc2f7604a" />
 
 
 ## RESULT:
